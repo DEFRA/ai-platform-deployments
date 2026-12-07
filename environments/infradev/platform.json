@@ -1,10 +1,10 @@
 {
   "environment": "infradev",
-  "operationId": "01a240f7-5173-7959-ab68-42c958677479",
-  "previousRelease": "v0.14.0",
-  "release": "v0.15.0",
-  "requestedAt": "2026-12-04T12:11:19.795Z",
+  "operationId": "01a25060-d616-7fe5-9d58-86841dda4fee",
+  "previousRelease": "v0.15.0",
+  "release": "v0.14.0",
+  "requestedAt": "2026-12-07T12:00:53.270Z",
   "requestedBy": "entra:53522fdb-f3ad-4c5e-9866-d84f1ce63ad5",
   "schemaVersion": 1,
-  "sha": "60fc8352e8a681483f4fd78e745ab7b479997bb2"
+  "sha": "2cf1e05e2a73958d755911ae952f278840cc3d75"
 }
