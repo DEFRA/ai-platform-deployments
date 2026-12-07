@@ -1,10 +1,10 @@
 {
   "environment": "infradev",
-  "operationId": "rel-infradev-v0-15-4-47839430563",
-  "previousRelease": "v0.15.3",
-  "release": "v0.15.4",
-  "requestedAt": "2026-12-07T14:14:19.013Z",
+  "operationId": "rel-infradev-v0-16-0-47865401042",
+  "previousRelease": "v0.15.4",
+  "release": "v0.16.0",
+  "requestedAt": "2026-12-07T16:21:41.004Z",
   "requestedBy": "app:ai-platform-orchestrator",
   "schemaVersion": 1,
-  "sha": "eb7de45be7de8be1026113bbe8d6a12e42acd863"
+  "sha": "f423a41020ecaae93c166fefaabfdaf0cbc58c76"
 }
